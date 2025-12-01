@@ -1,0 +1,18 @@
+{
+  "name": "KoraTop",
+  "short_name": "KoraTop",
+  "start_url": "/?utm_source=pwa",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d24949",
+  "description": "توقعات مباريات كرة القدم وتحليل رياضي بالذكاء الاصطناعي",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://blogger.googleusercontent.com/img/a/AVvXsEi6upsP9kKBLldnrVOa3O9rkUyetFpm_HLaCDdsqYyIgcmgzBa2Fu8zgMcOCAfIINpm9-hBzHJgIBIoU6O_WQgVfgoakjwIqU5adrbQTN0oive1J8NbrKhd_nq1cnZIN4ohROjt39mt2OwaLWF3TLWhJirJcXS03yp1SH7cNbyMQd3GtJAvBEu-_AlDQYsE",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
